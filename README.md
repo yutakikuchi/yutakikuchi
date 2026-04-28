@@ -16,7 +16,7 @@ Do&Do. 株式会社 代表取締役。AIパーソナルトレーナー「エア�
 
 ## Links
 
-- X: https://x.com/yutakikuchi_
+- X: [https://x.com/yutakikuchi_](https://x.com/yutakikuchi_)
 - LinkedIn: https://jp.linkedin.com/in/%E4%BD%91%E5%A4%AA-%E8%8F%8A%E6%B1%A0-36291a44
 - note: https://note.com/yutakikuchi
 - Speaker Deck: https://speakerdeck.com/yutakikuchi
